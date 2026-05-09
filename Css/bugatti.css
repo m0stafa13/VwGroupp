@@ -1,0 +1,95 @@
+:root{
+    --mainColor:#FAF3E1;
+    --secColor:#F5E7C6;
+    --thirdColor:#FF6D1F;
+    --forthColor:#222222;
+}
+::selection{
+    background-color: var(--thirdColor ) !important;
+    color: var(--forthColor);
+}
+.mCol{
+    color: var(--mainColor) !important;
+}
+.sCol{
+    color: var(--secColor) !important;
+}
+.tCol{
+    color: var(--thirdColor) !important;
+}
+.fCol{
+    color: var(--forthColor) !important;
+}
+
+.mBg{
+    background-color: var(--mainColor) !important;
+}
+.sBg{
+    background-color: var(--secColor) !important;
+}
+.thBg{
+    background-color: var(--thirdColor) !important;
+}
+.fBg{
+    background-color: var(--forthColor) !important;
+}
+.titleFont{
+ font-family: "Playwrite DK Uloopet Guides", cursive;
+}
+.parFont{
+ font-family: "VT323", monospace;
+}
+.homeFont{
+    font-size: 60px;
+}
+img{
+    width: 100%;
+}
+/* Home */
+
+
+.home{
+    background-image: linear-gradient(#22222295,#222222,#22222298),url(../image/bugattihome.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center  top;
+
+}
+
+.sso{
+  background-color: #33333393 !important;
+  transition: all 0.5s;
+}
+.sso:hover{
+  opacity: 1 !important;
+}
+
+
+ 
+ 
+
+.up{
+  background-color: var(--thirdColor    ) !important;
+  color: var(--fifthWhite);
+  width: 50px;
+  height: 50px;
+  bottom: 10px;
+  right: 20px;
+  border-radius: 100%; 
+  border-color: var(--secColor) !important;
+  
+}
+a{
+  text-decoration: none ;
+}
+.up {
+  color: var(--forthColor) !important   ;
+}
+
+
+@media (max-width: 768px) { 
+
+    .logoIm{
+    width: 90px !important;
+}
+ }

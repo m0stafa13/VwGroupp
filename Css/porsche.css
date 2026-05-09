@@ -1,0 +1,53 @@
+:root{
+    --mainColor:#FCDC99;
+    --secColor:#E3AB36;
+    --thirdColor:#432918;
+    --forthColor:#000000;
+}
+.mCol{
+    color: var(--mainColor) !important;
+}
+.sCol{
+    color: var(--secColor) !important;
+}
+.tCol{
+    color: var(--thirdColor) !important;
+}
+.fCol{
+    color: var(--forthColor) !important;
+}
+
+.mBg{
+    background-color: var(--mainColor) !important;
+}
+.sBg{
+    background-color: var(--secColor) !important;
+}
+.thBg{
+    background-color: var(--thirdColor) !important;
+}
+.fBg{
+    background-color: var(--forthColor) !important;
+}
+.titleFont{
+  font-family: "Inspiration", cursive;}
+.parFont{
+  font-family: "Edu AU VIC WA NT Dots", cursive;
+
+}
+.homeFont{
+    font-size: 90px;
+}
+img{
+    width: 100%;
+}
+/* Home */
+
+
+.home{
+    background-image: linear-gradient(#00000074,#000000b9,#00000056),url(../image/porsche\ home.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center  center;
+
+}

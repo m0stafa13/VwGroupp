@@ -1,0 +1,129 @@
+:root{
+    --mainBlack:#091413;
+    --mainGreen:#285A48;
+    --secGreen:#408A71;
+    --thirdGreen:#B0E4CC;
+}
+*{
+    color: white    ;
+}
+.blackBg{
+    background-color: var(--mainBlack);
+}
+img{
+    width: 100%;
+}
+::selection{
+    background-color: #408A71;
+    color: #B0E4CC;
+}
+body{
+    background-color: var(--mainBlack);
+}
+.mainColorB{
+    color: var(--mainBlack);
+}
+.secBg{
+    background-color: var(--secGreen);
+}
+.mainColor{
+    color: var(--mainGreen);
+}
+.navBG{
+    background-color: #091413e8;
+}
+.mmn{
+    border-color: rgb(189, 191, 192) !important;
+
+}
+.navImg{
+   width: 70px; 
+}
+.active{
+    color:  var(--mainGreen) !important;
+   
+    
+}
+
+.nameFont{
+    font-family: "Playwrite IE", cursive;
+}
+.parFont{
+       font-family: "Comic Neue", cursive;
+
+}
+
+
+
+/* Start in home  */
+.homeBg{
+background-image: linear-gradient( #091413b4,#091413e1,#091413db),url(../image/home9.png);
+height: 100vh;
+background-size: cover;
+background-position: bottom center;
+}
+
+.button{
+    background-color: #091413 !important;
+    border-color: var(--secGreen) !important;
+}
+
+
+/* Start in about section  */
+
+.nameAfter::after {
+    content: "";
+    background-color: var(--mainGreen);
+    width: 100px;
+    height: 3px;
+    position: absolute;
+    top: 103%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* Start in Brands section */
+.brandSection{
+    background-color: var(--thirdGreen);
+}
+
+/* Start in gallery section */
+
+.carImg{
+      transform: scale(1.2);
+transition: all 0.3S;
+}
+.carImg:hover{
+  transform: scale(1.4);
+}
+
+
+
+
+footer p {
+    margin: 0;
+}
+
+
+.icon{
+    width: 35px ;
+    height: 35px;
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+ background-color: var(--mainGreen);
+}
+
+.imamg{
+    width: 100px;
+}
+
+@media (min-width: 768px) { 
+
+    .imamg{
+    width: 100%;
+}
+ }

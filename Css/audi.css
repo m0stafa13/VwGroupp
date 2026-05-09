@@ -1,0 +1,94 @@
+:root {
+  --color1: #f6e7bc;
+  --color2: #0ac4e0;
+  --color3: #0992c2;
+  --color4: #0b2d72;
+  --color5: #2c2c2c;
+}
+
+.fontP {
+  font-family: "Saira Stencil", sans-serif;
+}
+.fontH {
+  font-family: "Playwrite IE", cursive;
+}
+
+.bg1 {
+  background-color: var(--color1);
+}
+.bg2 {
+  background-color: var(--color2);
+}
+.bg3 {
+  background-color: var(--color3);
+}
+.bg4 {
+  background-color: var(--color4);
+}
+.bg5 {
+  background-color: var(--color5);
+}
+
+.text1 {
+  color: var(--color1);
+}
+.text2 {
+  color: var(--color2);
+}
+.text3 {
+  color: var(--color3);
+}
+.text4 {
+  color: var(--color4);
+}
+.text5 {
+  color: var(--color5);
+}
+
+img {
+  width: 100%;
+}
+.active {
+  color: var(--color5) !important;
+  font-family: "Playwrite IE", cursive;
+}
+.home {
+  background-image:
+    linear-gradient(#2c2c2c8a, #2c2c2ce1, #2c2c2cec), url(../image/audi/Q88.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+.fontHome {
+  font-size: 70px;
+}
+
+
+
+
+
+.up{
+  background-color: var(--thirdColor    ) !important;
+  color: var(--fifthWhite);
+  width: 50px;
+  height: 50px;
+  bottom: 10px;
+  right: 20px;
+  border-radius: 100%; 
+  border-color: var(--secColor) !important;
+  
+}
+a{
+  text-decoration: none ;
+}
+.up {
+  color: var(--forthColor) !important   ;
+}
+
+
+@media (max-width: 768px) { 
+
+    .logoIm{
+    width: 90px !important;
+}
+ }
