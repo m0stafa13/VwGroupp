@@ -35,11 +35,36 @@
   font-family: "Edu AU VIC WA NT Dots", cursive;
 
 }
+h1{
+  font-family: "Inspiration", cursive;}
+
+h2{
+  font-family: "Inspiration", cursive;}
+
+h3{
+  font-family: "Inspiration", cursive;}
+
+h4{
+  font-family: "Inspiration", cursive;}
+
+h5{
+  font-family: "Inspiration", cursive;}
+
+h6{
+  font-family: "Inspiration", cursive;}
+p{
+  font-family: "Edu AU VIC WA NT Dots", cursive;
+
+}
 .homeFont{
     font-size: 90px;
 }
 img{
     width: 100%;
+}
+::selection{
+    color: var(--thirdColor);
+    background-color: var(--mainColor);
 }
 /* Home */
 
@@ -50,4 +75,26 @@ img{
     background-size: cover;
     background-position: center  center;
 
+}
+
+
+
+
+
+.up{
+  background-color: var(--thirdColor    ) !important;
+  color: var(--fifthWhite);
+  width: 50px;
+  height: 50px;
+  bottom: 10px;
+  right: 20px;
+  border-radius: 100%; 
+  border-color: var(--secColor) !important;
+  
+}
+a{
+  text-decoration: none ;
+}
+.up {
+  color: var(--forthColor) !important   ;
 }
