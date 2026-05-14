@@ -5,7 +5,9 @@
   --color4: #0b2d72;
   --color5: #2c2c2c;
 }
-
+.logoIm{
+  width: 120px;
+}
 .fontP {
   font-family: "Saira Stencil", sans-serif;
 }
@@ -92,3 +94,25 @@ a{
     width: 90px !important;
 }
  }
+ 
+
+
+ .sideMenu{
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    padding: 20px;
+    transition: 0.5s;
+    z-index: 2;
+}
+
+.sideMenu a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 20px 0;
+    font-size: 20px;
+}

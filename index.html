@@ -79,6 +79,8 @@
           </ul>
         </div>
       </div>
+      
+    <button class="btn btn-outline-light" onclick="openMenu()">Menu</button>
     </nav>
 
     <!-- Start in home section  -->
@@ -241,53 +243,69 @@
             <div class="w-75 m-auto">
               <div class="form-floating mb-3">
                 <input
+                
                   type="email"
                   class="form-control"
-                  id="floatingInput"
+                  id="email"
                   placeholder="name@example.com"
                 />
-                <label for="floatingInput">Email address</label>
+                <label for="email">Email address</label>
+                              <div id="emailError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
               </div>
               <div class="form-floating mb-3">
                 <input
+                id="userName"
                   type="text"
                   class="form-control"
                   placeholder="Your Name"
                 />
-                <label for="">Your Name </label>
+                <label for="userName">Your Name </label>
+                              <div id="nameError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
               </div>
 
               <div class="form-floating mb-3">
                 <input
+                id="userPhone"
                   type="number"
-                  class="form-control"
+                  class="form-control "
                   placeholder="Your phone number"
+                  
+                  
                 />
-                <label for="floatingPassword">Your phone </label>
+                <label for="userPhone">Your phone </label>
+                              <div id="numberError" class="bg-dark text-danger ps-2  rounded   my-1"></div>
+
               </div>
 
               <div class="form-floating">
                 <textarea
                   class="form-control"
+                
                   placeholder="Leave a comment here"
-                  id="floatingTextarea2"
+                  id="userMessage"
                   style="height: 100px"
+                  
                 ></textarea>
-                <label for="floatingTextarea2">Comments</label>
+                <label for="userMessage">Comments</label>
+                              <div id="messageError" class="bg-dark text-danger ps-2  rounded   my-1"></div>
+
               </div>
               <div class="text-center">
-                <button
-                  class="btn btn-dark w-25 text-center py-3 my-2 disabled"
+                <button onclick="vwValidation();" type="button"
+                  class="btn btn-dark w-25 text-center py-3 my-2  "
                 >
                   Send
                 </button>
               </div>
             </div>
           </form>
+          <div id="userAlert" class="text-end pe-5 my-2 bg-success   text-center fs-4 rounded text-black "> </div>
         </div>
       </div>
     </section>
-
+ 
     <!-- Start in footer section  -->
     <footer class="bg-black my-0">
       <div class="mb-0 pt-4">
@@ -315,6 +333,35 @@
         </div>
       </div>
     </footer>
+
+
+
+
+
+       <section>
+
+
+
+<div id="sideMenu" class="sideMenu">
+
+    <button class="btn btn-outline-danger" onclick="closeMenu()">close</button>
+
+    <a href="index.html">Volex</a>
+    <a href="bages/audi .html">Audi</a>
+    <a href="bages/bently.html">Bently</a>
+    <a href="bages/lambo.html">Lamborghini</a>
+    <a href="bages/porsche.html">Porsche</a>
+    
+  <a href="bages/login.html"><button class="btn btn-outline-primary w-100">Create Acount</button></a>
+
+</div>
+
+
+      </section>
+
+ 
+
+    <script src="Js/vw.js"></script>
 
     <script src="Js/bootstrap.bundle.js"></script>
   </body>

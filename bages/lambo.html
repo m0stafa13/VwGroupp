@@ -20,9 +20,9 @@
     <link rel="stylesheet" href="../Css/bootstrap.min.css" />
     <link rel="stylesheet" href="../Css/lambo.css" />
   </head>
-  <body>
+  <body class="sBg">
     <nav
-      class="navbar navbar-expand-lg thBg shadow-lg position-fixed start-0 end-0"
+      class="navbar navbar-expand-lg thBg shadow-lg position-fixed start-0 end-0 z-1"
     >
       <div class="container">
         <div>
@@ -72,6 +72,9 @@
           </ul>
         </div>
       </div>
+
+      
+    <button class="btn btn-outline-light" onclick="openMenu()">Menu</button>
     </nav>
     <!-- Start home badge -->
     <section>
@@ -86,17 +89,52 @@
     </section>
 
     <section>
-      <div class="">
-        <div class="container">
-          <div class="d-flex justify-content-center mt-5">
-            <img src="../image/laz.jpg" class="w-50 mt-5 bg-info" alt="" />
-          </div>
-          <h1 class="text-center mainFont">نهارك لذيذ</h1>
-          <h2 class="text-center">بعد التامن انشاء الله</h2>
+      <div class="container d-flex justify-content-center ">
+      <div>
+          <div class="   d-flex flex-column   align-items-center">
+          <h2 class="text-center mt-5 titleFont fs-1">Image Slider </h2>
+        <div class=" w-100     d-flex flex-column just my-5 ">
+ 
+  
+   <div>
+       <img id="sliderImg" class="rounded" src="../image/lambo/4.jpg" ></div>
+
+  <div class="text-center mt-3">
+       <button class="  btn-outline-danger  w-25 py-1 fs-1   btn" onclick="prevImage()"><</button>
+    <button class="  btn-outline-danger py-1 fs-1 w-25  btn " onclick="nextImage()">></button>
+  </div>
+  
+
+        </div>
         </div>
       </div>
+      </div>
     </section>
+       <section>
 
+
+
+<div id="sideMenu" class="sideMenu">
+
+    <button class="btn btn-outline-danger" onclick="closeMenu()">close</button>
+
+    <a href="../index.html">Volex</a>
+    <a href="audi .html">Audi</a>
+    <a href="bently.html">Bently</a>
+    <a href="lambo.html">Lamborghini</a>
+    <a href="porsche.html">Porsche</a>
+    
+  <a href="login.html"><button class="btn btn-outline-primary w-100">Create Acount</button></a>
+
+</div>
+
+
+      </section>
+
+   
+<script src="../Js/lambo.js">
+
+</script>
     <script src="../Js/bootstrap.bundle.js"></script>
   </body>
 </html>

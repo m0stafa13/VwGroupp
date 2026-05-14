@@ -126,3 +126,24 @@ a{
 .up a{
   color: var(--fifthWhite);
 }
+
+
+ .sideMenu{
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    padding: 20px;
+    transition: 0.5s;
+    z-index: 9999;
+}
+
+.sideMenu a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 20px 0;
+    font-size: 20px;
+}

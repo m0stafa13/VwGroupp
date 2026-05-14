@@ -1,0 +1,11 @@
+.main{
+    height: 100vh ;
+    background-color: aquamarine;
+}
+
+img:hover{
+    transform: scale(1.4);
+}
+img{
+    transition: all 2s;
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../Css/login.css">
+    <link rel="stylesheet" href="../Css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Css/all.min.css">
+</head>
+
+<body>
+
+
+    <div class=" ">
+ 
+<div class="text-center  pt-2 mb-0"> <button id="darkMose" onclick="startDark();" class="btn btn-outline-danger text-center">Light</button></div>
+ 
+        <div class="container d-flex  justify-content-center align-items-center hell flex-column ">
+       
+    <button class="btn btn-outline-light my-3" onclick="openMenu()">Menu</button>
+            <div class="  p-2 p-lg-4 d-flex flex-column gap-2  col-11 col-md-8 shadow-lg bgiImage rounded  ">
+                <h2 class="text-center col5 mainFont mb-lg-4">Create Acount</h2>
+
+
+                <!-- first name -->
+
+                <input type="text" class="form-control py-3  " id="fName" placeholder="first Name" />
+                <div id="fNameError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
+
+                <!-- last name -->
+
+
+                <input type="text" class="form-control py-3  " id="lName" placeholder="Last Name" />
+                <div id="lNameError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
+                <!-- email name -->
+
+
+                <input type="email" class="form-control py-3  " id="email" placeholder="your email" />
+
+                <div id="emailError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
+
+                <!-- password   -->
+
+
+                <input type="password" class="form-control py-3  " id="userPassword" placeholder="your Password" />
+
+                <div id="userPasswordError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
+
+
+
+                <!-- rePassword   -->
+
+                <input type="password" class="form-control py-3  " id="rePassword" placeholder="Re password" />
+
+                <div id="rePasswordError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
+
+
+
+                <!--user number-->
+
+                <input type="number" class="form-control py-3  " id="userNumber" placeholder="your number" />
+
+                <div id="userNumberError" class="bg-dark text-danger ps-2  rounded  my-1"></div>
+
+                <!-- button -->
+
+                <div class="text-center">
+                    <button type="button" class="btn btn-outline-light py-3 w-50 " onclick="validation()">Create</button>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+       <section>
+
+
+<div id="sideMenu" class="sideMenu">
+
+    <button class="btn btn-outline-danger" onclick="closeMenu()">close</button>
+
+    <a href="../index.html">Volex</a>
+    <a href="audi .html">Audi</a>
+    <a href="bently.html">Bently</a>
+    <a href="lambo.html">Lamborghini</a>
+    <a href="porsche.html">Porsche</a>
+    
+  <a href="login.html"><button class="btn btn-outline-primary w-100">Create Acount</button></a>
+
+</div>
+
+
+      </section>
+
+ 
+
+
+
+
+    <script src="../Js/bootstrap.bundle.js"></script>
+    <script src="../Js/login.js"></script>
+</body>
+
+</html>

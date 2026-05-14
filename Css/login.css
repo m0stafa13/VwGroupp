@@ -1,0 +1,74 @@
+ 
+.bgiImage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.479),rgba(0, 0, 0, 0.422),rgba(0, 0, 0, 0.422)),url(../image/porshehome.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+ 
+
+::selection{
+    color: #2C3947;
+    background-color:  #E8EDF2;
+}
+
+.col1{
+    color:  #E8EDF2;
+}
+.col2{
+    color: #2C3947;
+}
+.col3{
+    color:  #547A95;
+}
+.col4{
+    color: #547A95;
+}
+.col5{
+    color:#C2A56D;
+}
+
+.bg1{
+    background-color:  #E8EDF2;
+}
+.bg2{
+    background-color: #2C3947;
+}
+.bg3{
+    background-color:  #547A95;
+}
+.bg4{
+    background-color: #547A95;
+}
+.bg5{
+    background-color:#C2A56D;
+}
+
+.mainFont{
+  font-family: "Playwrite GB S", cursive;
+  font-size: 40px !important;
+}
+ 
+
+
+ .sideMenu{
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    padding: 20px;
+    transition: 0.5s;
+    z-index: 9999;
+}
+
+.sideMenu a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+
+
