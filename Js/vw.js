@@ -46,19 +46,4 @@ emailError.innerHTML=""
 userAlert.innerHTML="هنشوف الرساله  "+userName+   " ماشي ياعم   "
 }
 }
-
-
-
-
-
-
-
-   
-        function openMenu(){
-    document.getElementById("sideMenu").style.left = "0";
-}
-
-function closeMenu(){
-    document.getElementById("sideMenu").style.left = "-300px";
-}
  
